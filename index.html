@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FROGAI — BNB Chain AI MEME 股票概念代币</title>
-  <meta name="description" content="FROGAI：首个基于 BNB Chain 的 AI MEME 股票概念代币。总量 10 亿，50% 公平铸造，50% 添加流动性。" />
+  <title data-i18n="page.title">FROGAI — BNB Chain AI MEME 股票概念代币</title>
+  <meta name="description" data-i18n-attr="content" data-i18n="page.metaDesc" content="FROGAI：首个基于 BNB Chain 的 AI MEME 股票概念代币。总量 10 亿，50% 公平铸造，50% 添加流动性。" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
@@ -21,15 +21,22 @@
         <img src="assets/frogai-logo.jpg" alt="FROGAI" class="logo-img" />
         <span class="logo-text">FROG<span class="logo-ai">AI</span></span>
       </a>
-      <button class="menu-toggle" id="menuToggle" aria-label="菜单">
-        <span></span><span></span><span></span>
-      </button>
+      <div class="nav-right">
+        <button class="lang-toggle" id="langToggle" aria-label="切换语言">
+          <span class="lang-option active" data-lang="zh">中</span>
+          <span class="lang-sep">/</span>
+          <span class="lang-option" data-lang="en">EN</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="菜单">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
       <ul class="nav-links" id="navLinks">
-        <li><a href="#presale">预售</a></li>
-        <li><a href="#tokenomics">代币经济</a></li>
-        <li><a href="#liquidity">流动性</a></li>
-        <li><a href="#roadmap">路线图</a></li>
-        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#presale" data-i18n="nav.presale">预售</a></li>
+        <li><a href="#tokenomics" data-i18n="nav.tokenomics">代币经济</a></li>
+        <li><a href="#liquidity" data-i18n="nav.liquidity">流动性</a></li>
+        <li><a href="#roadmap" data-i18n="nav.roadmap">路线图</a></li>
+        <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
       </ul>
     </div>
   </nav>
@@ -39,39 +46,39 @@
       <div class="hero-copy">
         <div class="badge">
           <span class="pulse"></span>
-          BNB Chain Fair Mint
+          <span data-i18n="hero.badge">BNB Chain Fair Mint</span>
         </div>
         <h1 class="hero-title">
           FROGAI
-          <span class="hero-sub">机械青蛙 · AI MEME 股票概念代币</span>
+          <span class="hero-sub" data-i18n="hero.subtitle">AI FROG · AI MEME 股票概念代币</span>
         </h1>
-        <p class="hero-desc">
+        <p class="hero-desc" data-i18n="hero.desc">
           首个基于 BNB Chain 的 AI MEME 股票概念代币。以 AI 为核心、社区为驱动、科技资产叙事为引擎，打造全新 MEME 价值生态。
         </p>
         <div class="hero-actions">
-          <a href="#presale" class="btn btn-primary">参与铸造</a>
-          <a href="#tokenomics" class="btn btn-ghost">了解代币经济</a>
+          <a href="#presale" class="btn btn-primary" data-i18n="hero.ctaPrimary">参与铸造</a>
+          <a href="#tokenomics" class="btn btn-ghost" data-i18n="hero.ctaSecondary">了解代币经济</a>
         </div>
         <div class="hero-stats">
           <div>
             <div class="hero-stat-value">1B</div>
-            <div class="hero-stat-label">总供应量</div>
+            <div class="hero-stat-label" data-i18n="hero.statTotal">总供应量</div>
           </div>
           <div>
             <div class="hero-stat-value">50%</div>
-            <div class="hero-stat-label">公平铸造</div>
+            <div class="hero-stat-label" data-i18n="hero.statMint">公平铸造</div>
           </div>
           <div>
             <div class="hero-stat-value">50%</div>
-            <div class="hero-stat-label">流动性池</div>
+            <div class="hero-stat-label" data-i18n="hero.statLiquidity">流动性池</div>
           </div>
         </div>
       </div>
       <div class="hero-visual">
         <div class="hero-ring"></div>
-        <img src="assets/frogai-hero.jpg" alt="FROGAI NVIDIA AI Mascot" class="hero-img" />
-        <div class="floating-tag tag-1">AI Powered</div>
-        <div class="floating-tag tag-2">Built for Future</div>
+        <img src="assets/frogai-hero.jpg" alt="FROGAI AI Mascot" class="hero-img" />
+        <div class="floating-tag tag-1" data-i18n="hero.tag1">AI Powered</div>
+        <div class="floating-tag tag-2" data-i18n="hero.tag2">Built for Future</div>
       </div>
     </div>
   </header>
@@ -79,21 +86,21 @@
   <section class="section presale" id="presale">
     <div class="container">
       <div class="section-head">
-        <span class="section-tag">Fair Mint</span>
-        <h2 class="section-title">公平铸造</h2>
-        <p class="section-desc">每份 10 万枚 FROGAI，售价 0.1 BNB，单账户上限 2 BNB。</p>
+        <span class="section-tag" data-i18n="presale.tag">Fair Mint</span>
+        <h2 class="section-title" data-i18n="presale.title">公平铸造</h2>
+        <p class="section-desc" data-i18n="presale.desc">每份 10 万枚 FROGAI，售价 0.1 BNB，单账户上限 2 BNB。</p>
       </div>
 
       <div class="presale-grid">
         <div class="presale-card glass">
           <div class="presale-card-head">
-            <h3>参与铸造</h3>
-            <span class="status-open">进行中</span>
+            <h3 data-i18n="presale.cardTitle">参与铸造</h3>
+            <span class="status-open" data-i18n="presale.status">进行中</span>
           </div>
 
           <div class="progress-box">
             <div class="progress-label">
-              <span>铸造进度</span>
+              <span data-i18n="presale.progress">铸造进度</span>
               <span id="progressText">0%</span>
             </div>
             <div class="progress-track">
@@ -107,21 +114,21 @@
 
           <div class="price-row">
             <div class="price-item">
-              <span class="price-label">单价</span>
+              <span class="price-label" data-i18n="presale.priceLabel">单价</span>
               <span class="price-value">0.1 BNB</span>
             </div>
             <div class="price-item">
-              <span class="price-label">每份数量</span>
+              <span class="price-label" data-i18n="presale.amountLabel">每份数量</span>
               <span class="price-value">100,000 FROGAI</span>
             </div>
             <div class="price-item">
-              <span class="price-label">单账户上限</span>
+              <span class="price-label" data-i18n="presale.maxLabel">单账户上限</span>
               <span class="price-value">2 BNB</span>
             </div>
           </div>
 
           <div class="wallet-box">
-            <button class="btn btn-connect" id="connectBtn">连接钱包</button>
+            <button class="btn btn-connect" id="connectBtn" data-i18n="presale.connect">连接钱包</button>
             <div class="wallet-info hidden" id="walletInfo">
               <span class="wallet-dot"></span>
               <span id="walletAddress">0x...</span>
@@ -130,8 +137,8 @@
 
           <div class="buy-form" id="buyForm">
             <label class="input-label">
-              购买份数
-              <span class="input-hint">1 份 = 0.1 BNB = 100,000 FROGAI</span>
+              <span data-i18n="presale.inputLabel">购买份数</span>
+              <span class="input-hint" data-i18n="presale.inputHint">1 份 = 0.1 BNB = 100,000 FROGAI</span>
             </label>
             <div class="input-wrap">
               <button class="qty-btn" id="minusBtn" aria-label="减少">−</button>
@@ -139,34 +146,34 @@
               <button class="qty-btn" id="plusBtn" aria-label="增加">+</button>
             </div>
             <div class="buy-meta">
-              <span>支付 <strong id="bnbCost">0.1 BNB</strong></span>
-              <span>获得 <strong id="tokenGet">100,000 FROGAI</strong></span>
+              <span><span data-i18n="presale.pay">支付</span> <strong id="bnbCost">0.1 BNB</strong></span>
+              <span><span data-i18n="presale.receive">获得</span> <strong id="tokenGet">100,000 FROGAI</strong></span>
             </div>
-            <button class="btn btn-primary btn-block" id="buyBtn">立即铸造</button>
-            <p class="form-note">请确保钱包在 BNB Chain 网络，并保留少量 BNB 作为 Gas。</p>
+            <button class="btn btn-primary btn-block" id="buyBtn" data-i18n="presale.buyBtn">立即铸造</button>
+            <p class="form-note" data-i18n="presale.gasNote">请确保钱包在 BNB Chain 网络，并保留少量 BNB 作为 Gas。</p>
           </div>
         </div>
 
         <div class="info-cards">
           <div class="info-card glass">
             <div class="info-icon">🛡️</div>
-            <h4>公平启动</h4>
-            <p>无私募、无团队预留，50% 总量进入公平铸造池。</p>
+            <h4 data-i18n="presale.info1Title">公平启动</h4>
+            <p data-i18n="presale.info1Desc">无私募、无团队预留，50% 总量进入公平铸造池。</p>
           </div>
           <div class="info-card glass">
             <div class="info-icon">💸</div>
-            <h4>添加流动性</h4>
-            <p>50% 代币用于添加流动性，支撑 DEX 交易与价格稳定。</p>
+            <h4 data-i18n="presale.info2Title">添加流动性</h4>
+            <p data-i18n="presale.info2Desc">50% 代币用于添加流动性，支撑 DEX 交易与价格稳定。</p>
           </div>
           <div class="info-card glass">
             <div class="info-icon">🧬</div>
-            <h4>AI + MEME</h4>
-            <p>机械青蛙形象致敬 AI 算力文化，社区驱动，让 AI 与 MEME 碰撞。</p>
+            <h4 data-i18n="presale.info3Title">AI + MEME</h4>
+            <p data-i18n="presale.info3Desc">AI FROG 形象致敬 AI 算力文化，社区驱动，让 AI 与 MEME 碰撞。</p>
           </div>
           <div class="info-card glass">
             <div class="info-icon">🔥</div>
-            <h4>燃烧通缩</h4>
-            <p>未来交易手续费部分回购并销毁，持续减少流通量。</p>
+            <h4 data-i18n="presale.info4Title">燃烧通缩</h4>
+            <p data-i18n="presale.info4Desc">未来交易手续费部分回购并销毁，持续减少流通量。</p>
           </div>
         </div>
       </div>
@@ -176,9 +183,9 @@
   <section class="section tokenomics" id="tokenomics">
     <div class="container">
       <div class="section-head">
-        <span class="section-tag">Tokenomics</span>
-        <h2 class="section-title">代币经济</h2>
-        <p class="section-desc">总量 1,000,000,000 FROGAI，分配透明。</p>
+        <span class="section-tag" data-i18n="tokenomics.tag">Tokenomics</span>
+        <h2 class="section-title" data-i18n="tokenomics.title">代币经济</h2>
+        <p class="section-desc" data-i18n="tokenomics.desc">总量 1,000,000,000 FROGAI，分配透明。</p>
       </div>
 
       <div class="tokenomics-grid">
@@ -190,23 +197,23 @@
           </svg>
           <div class="donut-center">
             <div class="donut-value">1B</div>
-            <div class="donut-label">FROGAI</div>
+            <div class="donut-label" data-i18n="tokenomics.donutLabel">FROGAI</div>
           </div>
         </div>
         <div class="tokenomics-list">
           <div class="tokenomics-item">
             <span class="tokenomics-dot" style="background:#76B900"></span>
             <div>
-              <h4>公平铸造池</h4>
-              <p>500,000,000 FROGAI（50%）用于本次公开铸造。</p>
+              <h4 data-i18n="tokenomics.mintTitle">公平铸造池</h4>
+              <p data-i18n="tokenomics.mintDesc">500,000,000 FROGAI（50%）用于本次公开铸造。</p>
             </div>
             <span class="tokenomics-pct">50%</span>
           </div>
           <div class="tokenomics-item">
             <span class="tokenomics-dot" style="background:#4CAF50"></span>
             <div>
-              <h4>流动性池</h4>
-              <p>500,000,000 FROGAI（50%）用于添加流动性。</p>
+              <h4 data-i18n="tokenomics.liqTitle">流动性池</h4>
+              <p data-i18n="tokenomics.liqDesc">500,000,000 FROGAI（50%）用于添加流动性。</p>
             </div>
             <span class="tokenomics-pct">50%</span>
           </div>
@@ -215,34 +222,34 @@
 
       <div class="tax-section">
         <div class="section-head" style="margin-top: 60px;">
-          <span class="section-tag">Transaction Tax</span>
-          <h2 class="section-title">交易税</h2>
-          <p class="section-desc">买入与卖出均收取 2% 交易税，持续奖励持有者并回流流动性。</p>
+          <span class="section-tag" data-i18n="tax.tag">Transaction Tax</span>
+          <h2 class="section-title" data-i18n="tax.title">交易税</h2>
+          <p class="section-desc" data-i18n="tax.desc">买入与卖出均收取 2% 交易税，持续奖励持有者并回流流动性。</p>
         </div>
         <div class="tax-grid">
           <div class="tax-card glass">
             <div class="tax-icon">🛒</div>
             <div class="tax-value">2%</div>
-            <h4>Buy Tax</h4>
-            <p>买入税费</p>
+            <h4 data-i18n="tax.buyTitle">Buy Tax</h4>
+            <p data-i18n="tax.buyDesc">买入税费</p>
           </div>
           <div class="tax-card glass">
             <div class="tax-icon">💰</div>
             <div class="tax-value">2%</div>
-            <h4>Holder Rewards</h4>
-            <p>持币分红，持续奖励长期持有者</p>
+            <h4 data-i18n="tax.holderTitle">Holder Rewards</h4>
+            <p data-i18n="tax.holderDesc">持币分红，持续奖励长期持有者</p>
           </div>
           <div class="tax-card glass">
             <div class="tax-icon">📉</div>
             <div class="tax-value">2%</div>
-            <h4>Sell Tax</h4>
-            <p>卖出税费</p>
+            <h4 data-i18n="tax.sellTitle">Sell Tax</h4>
+            <p data-i18n="tax.sellDesc">卖出税费</p>
           </div>
           <div class="tax-card glass">
             <div class="tax-icon">🌊</div>
             <div class="tax-value">2%</div>
-            <h4>Liquidity Backflow</h4>
-            <p>自动回流流动性底池，增强稳定性</p>
+            <h4 data-i18n="tax.liqTitle">Liquidity Backflow</h4>
+            <p data-i18n="tax.liqDesc">自动回流流动性底池，增强稳定性</p>
           </div>
         </div>
       </div>
@@ -252,31 +259,31 @@
   <section class="section liquidity" id="liquidity">
     <div class="container">
       <div class="section-head">
-        <span class="section-tag">Liquidity</span>
-        <h2 class="section-title">流动性机制</h2>
-        <p class="section-desc">50% 代币用于添加流动性，支撑公平交易与价格发现。</p>
+        <span class="section-tag" data-i18n="liquidity.tag">Liquidity</span>
+        <h2 class="section-title" data-i18n="liquidity.title">流动性机制</h2>
+        <p class="section-desc" data-i18n="liquidity.desc">50% 代币用于添加流动性，支撑公平交易与价格发现。</p>
       </div>
 
       <div class="liquidity-cards">
         <div class="liquidity-card glass">
           <div class="liquidity-num">01</div>
-          <h4>流动性锁定</h4>
-          <p>铸造结束后，50% 代币按既定计划注入 PancakeSwap 等 DEX 流动性池。</p>
+          <h4 data-i18n="liquidity.card1Title">流动性锁定</h4>
+          <p data-i18n="liquidity.card1Desc">铸造结束后，50% 代币按既定计划注入 PancakeSwap 等 DEX 流动性池。</p>
         </div>
         <div class="liquidity-card glass">
           <div class="liquidity-num">02</div>
-          <h4>交易深度</h4>
-          <p>充足的流动性支撑低滑点交易，确保公平价格发现与顺畅兑换。</p>
+          <h4 data-i18n="liquidity.card2Title">交易深度</h4>
+          <p data-i18n="liquidity.card2Desc">充足的流动性支撑低滑点交易，确保公平价格发现与顺畅兑换。</p>
         </div>
         <div class="liquidity-card glass">
           <div class="liquidity-num">03</div>
-          <h4>生态增长</h4>
-          <p>后续交易手续费持续回购并注入流动性，推动长期生态健康发展。</p>
+          <h4 data-i18n="liquidity.card3Title">生态增长</h4>
+          <p data-i18n="liquidity.card3Desc">后续交易手续费持续回购并注入流动性，推动长期生态健康发展。</p>
         </div>
       </div>
 
       <div class="disclaimer-box">
-        <p><strong>声明：</strong>FROGAI 是社区 MEME 代币，与 NVIDIA Corporation 及其关联公司无官方关联。流动性机制由社区运营，不构成任何投资建议或收益承诺。加密货币波动极大，请理性参与。</p>
+        <p data-i18n="liquidity.disclaimer" data-i18n-html="liquidity.disclaimer"><strong>声明：</strong>FROGAI 是社区 MEME 代币，与 NVIDIA Corporation 及其关联公司无官方关联。流动性机制由社区运营，不构成任何投资建议或收益承诺。加密货币波动极大，请理性参与。</p>
       </div>
     </div>
   </section>
@@ -284,41 +291,41 @@
   <section class="section roadmap" id="roadmap">
     <div class="container">
       <div class="section-head">
-        <span class="section-tag">Roadmap</span>
-        <h2 class="section-title">路线图</h2>
+        <span class="section-tag" data-i18n="roadmap.tag">Roadmap</span>
+        <h2 class="section-title" data-i18n="roadmap.title">路线图</h2>
       </div>
 
       <div class="roadmap-line">
         <div class="roadmap-item active">
           <div class="roadmap-dot"></div>
           <div class="roadmap-card glass">
-            <span class="roadmap-phase">Phase 1</span>
-            <h4>Genesis 铸造</h4>
-            <p>公平铸造启动，建立社区，完成初始流动性布局。</p>
+            <span class="roadmap-phase" data-i18n="roadmap.phase1Tag">Phase 1</span>
+            <h4 data-i18n="roadmap.phase1Title">Genesis 铸造</h4>
+            <p data-i18n="roadmap.phase1Desc">公平铸造启动，建立社区，完成初始流动性布局。</p>
           </div>
         </div>
         <div class="roadmap-item">
           <div class="roadmap-dot"></div>
           <div class="roadmap-card glass">
-            <span class="roadmap-phase">Phase 2</span>
-            <h4>上线 DEX</h4>
-            <p>在 PancakeSwap 等 BNB Chain DEX 上线交易，添加流动性。</p>
+            <span class="roadmap-phase" data-i18n="roadmap.phase2Tag">Phase 2</span>
+            <h4 data-i18n="roadmap.phase2Title">上线 DEX</h4>
+            <p data-i18n="roadmap.phase2Desc">在 PancakeSwap 等 BNB Chain DEX 上线交易，添加流动性。</p>
           </div>
         </div>
         <div class="roadmap-item">
           <div class="roadmap-dot"></div>
           <div class="roadmap-card glass">
-            <span class="roadmap-phase">Phase 3</span>
-            <h4>流动性与燃烧</h4>
-            <p>添加 PancakeSwap 流动性池并上线交易手续费回购销毁机制。</p>
+            <span class="roadmap-phase" data-i18n="roadmap.phase3Tag">Phase 3</span>
+            <h4 data-i18n="roadmap.phase3Title">流动性与燃烧</h4>
+            <p data-i18n="roadmap.phase3Desc">添加 PancakeSwap 流动性池并上线交易手续费回购销毁机制。</p>
           </div>
         </div>
         <div class="roadmap-item">
           <div class="roadmap-dot"></div>
           <div class="roadmap-card glass">
-            <span class="roadmap-phase">Phase 4</span>
-            <h4>AI 生态扩展</h4>
-            <p>推出 NFT、AI 算力主题社区活动与合作伙伴计划。</p>
+            <span class="roadmap-phase" data-i18n="roadmap.phase4Tag">Phase 4</span>
+            <h4 data-i18n="roadmap.phase4Title">AI 生态扩展</h4>
+            <p data-i18n="roadmap.phase4Desc">推出 NFT、AI 算力主题社区活动与合作伙伴计划。</p>
           </div>
         </div>
       </div>
@@ -328,45 +335,45 @@
   <section class="section faq" id="faq">
     <div class="container">
       <div class="section-head">
-        <span class="section-tag">FAQ</span>
-        <h2 class="section-title">常见问题</h2>
+        <span class="section-tag" data-i18n="faq.tag">FAQ</span>
+        <h2 class="section-title" data-i18n="faq.title">常见问题</h2>
       </div>
 
       <div class="faq-list">
         <div class="faq-item glass">
           <button class="faq-q">
-            <span>如何参与 FROGAI 铸造？</span>
+            <span data-i18n="faq.q1">如何参与 FROGAI 铸造？</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-a">
-            <p>使用支持 BNB Chain 的钱包（如 MetaMask、Trust Wallet），连接本页面，输入购买份数并确认交易即可。每份 0.1 BNB，单账户上限 2 BNB。</p>
+            <p data-i18n="faq.a1">使用支持 BNB Chain 的钱包（如 MetaMask、Trust Wallet），连接本页面，输入购买份数并确认交易即可。每份 0.1 BNB，单账户上限 2 BNB。</p>
           </div>
         </div>
         <div class="faq-item glass">
           <button class="faq-q">
-            <span>FROGAI 总量是多少？</span>
+            <span data-i18n="faq.q2">FROGAI 总量是多少？</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-a">
-            <p>总量固定 1,000,000,000 枚（10 亿），其中 50% 用于公平铸造，50% 用于添加流动性。</p>
+            <p data-i18n="faq.a2">总量固定 1,000,000,000 枚（10 亿），其中 50% 用于公平铸造，50% 用于添加流动性。</p>
           </div>
         </div>
         <div class="faq-item glass">
           <button class="faq-q">
-            <span>流动性如何添加？</span>
+            <span data-i18n="faq.q3">流动性如何添加？</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-a">
-            <p>公平铸造结束后，50% 代币将用于在 PancakeSwap 等 DEX 添加流动性，并视情况进行锁定。具体方案以社区公告为准。</p>
+            <p data-i18n="faq.a3">公平铸造结束后，50% 代币将用于在 PancakeSwap 等 DEX 添加流动性，并视情况进行锁定。具体方案以社区公告为准。</p>
           </div>
         </div>
         <div class="faq-item glass">
           <button class="faq-q">
-            <span>FROGAI 与 NVIDIA 有关系吗？</span>
+            <span data-i18n="faq.q4">FROGAI 与 NVIDIA 有关系吗？</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-a">
-            <p>没有。FROGAI 是首个基于 BNB Chain 的 AI MEME 股票概念代币，与 NVIDIA Corporation 及其关联公司无任何官方关系。相关奖励活动权益由社区运营，不构成任何证券或股票承诺。</p>
+            <p data-i18n="faq.a4">没有。FROGAI 是首个基于 BNB Chain 的 AI MEME 股票概念代币，与 NVIDIA Corporation 及其关联公司无任何官方关系。相关奖励活动权益由社区运营，不构成任何证券或股票承诺。</p>
           </div>
         </div>
       </div>
@@ -379,11 +386,11 @@
         <img src="assets/frogai-logo.jpg" alt="FROGAI" class="logo-img" />
         <span class="logo-text">FROG<span class="logo-ai">AI</span></span>
       </div>
-      <p class="footer-copy">© 2026 FROGAI Community. 仅供娱乐，不构成投资建议。</p>
+      <p class="footer-copy" data-i18n="footer.copy">© 2026 FROGAI Community. 仅供娱乐，不构成投资建议。</p>
       <div class="footer-links">
-        <a href="#" target="_blank">Twitter / X</a>
-        <a href="#" target="_blank">Telegram</a>
-        <a href="#" target="_blank">GitHub</a>
+        <a href="#" target="_blank" data-i18n="footer.twitter">Twitter / X</a>
+        <a href="#" target="_blank" data-i18n="footer.telegram">Telegram</a>
+        <a href="#" target="_blank" data-i18n="footer.github">GitHub</a>
       </div>
     </div>
   </footer>
