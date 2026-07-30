@@ -130,8 +130,19 @@
           <div class="wallet-box">
             <button class="btn btn-connect" id="connectBtn" data-i18n="presale.connect">连接钱包</button>
             <div class="wallet-info hidden" id="walletInfo">
-              <span class="wallet-dot"></span>
-              <span id="walletAddress">0x...</span>
+              <div class="wallet-row">
+                <span class="wallet-dot"></span>
+                <span data-i18n="wallet.status">已连接</span>
+                <span id="walletAddress" class="wallet-address">0x...</span>
+              </div>
+              <div class="wallet-row">
+                <span class="wallet-label" data-i18n="wallet.network">网络</span>
+                <span class="wallet-value" id="walletNetwork">BNB Chain</span>
+              </div>
+              <div class="wallet-row">
+                <span class="wallet-label" data-i18n="wallet.balance">余额</span>
+                <span class="wallet-value" id="walletBalance">-- BNB</span>
+              </div>
             </div>
           </div>
 

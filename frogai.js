@@ -109,6 +109,9 @@
       'wallet.cancel': '用户取消',
       'buy.noWallet': '请先连接钱包。',
       'buy.limit': '每账户限购 {max} 份（{bnb} BNB）。',
+      'wallet.status': '已连接',
+      'wallet.network': '网络',
+      'wallet.balance': '余额',
       'buy.alertTitle': '预售合约地址尚未配置。',
       'buy.alertBody': '当前模拟请求：\n购买 {shares} 份，支付 {bnb} BNB。\n\n请将合约地址更新为真实地址后重新部署。'
     },
@@ -217,6 +220,9 @@
       'wallet.cancel': 'User cancelled',
       'buy.noWallet': 'Please connect your wallet first.',
       'buy.limit': 'Max {max} shares per account ({bnb} BNB).',
+      'wallet.status': 'Connected',
+      'wallet.network': 'Network',
+      'wallet.balance': 'Balance',
       'buy.alertTitle': 'Presale contract address not configured.',
       'buy.alertBody': 'Current simulated request:\nBuy {shares} shares, pay {bnb} BNB.\n\nPlease update the contract address to a real one before redeploying.'
     }
@@ -282,6 +288,8 @@
   const connectBtn = document.getElementById('connectBtn');
   const walletInfo = document.getElementById('walletInfo');
   const walletAddress = document.getElementById('walletAddress');
+  const walletNetwork = document.getElementById('walletNetwork');
+  const walletBalance = document.getElementById('walletBalance');
   const shareInput = document.getElementById('shareInput');
   const minusBtn = document.getElementById('minusBtn');
   const plusBtn = document.getElementById('plusBtn');
@@ -335,6 +343,40 @@
     return addr.slice(0, 6) + '…' + addr.slice(-4);
   }
 
+  function getChainName(chainId) {
+    const id = parseInt(chainId, 16);
+    const map = {
+      1: 'Ethereum',
+      56: 'BNB Chain',
+      97: 'BNB Chain Testnet',
+      137: 'Polygon',
+      42161: 'Arbitrum',
+      10: 'Optimism'
+    };
+    return map[id] || ('Chain ' + id);
+  }
+
+  async function updateWalletInfo(account) {
+    if (!account || !window.ethereum) return;
+    walletAddress.textContent = formatAddress(account);
+    walletNetwork.textContent = '...';
+    walletBalance.textContent = '-- BNB';
+    try {
+      const chainId = await window.ethereum.request({ method: 'eth_chainId' });
+      walletNetwork.textContent = getChainName(chainId);
+      const balanceHex = await window.ethereum.request({
+        method: 'eth_getBalance',
+        params: [account, 'latest']
+      });
+      const balance = parseInt(balanceHex, 16) / 1e18;
+      walletBalance.textContent = balance.toFixed(4) + ' BNB';
+    } catch (err) {
+      console.error(err);
+      walletNetwork.textContent = 'BNB Chain';
+      walletBalance.textContent = '-- BNB';
+    }
+  }
+
   async function connectWallet() {
     if (!window.ethereum) {
       alert(t('wallet.install'));
@@ -344,9 +386,9 @@
       const accounts = await window.ethereum.request({ method: 'eth_requestAccounts' });
       if (accounts && accounts.length) {
         connectedAccount = accounts[0];
-        walletAddress.textContent = formatAddress(connectedAccount);
         connectBtn.classList.add('hidden');
         walletInfo.classList.remove('hidden');
+        await updateWalletInfo(connectedAccount);
       }
     } catch (err) {
       console.error(err);
@@ -362,8 +404,11 @@
         walletInfo.classList.add('hidden');
       } else {
         connectedAccount = accounts[0];
-        walletAddress.textContent = formatAddress(connectedAccount);
+        updateWalletInfo(connectedAccount);
       }
+    });
+    window.ethereum.on('chainChanged', () => {
+      if (connectedAccount) updateWalletInfo(connectedAccount);
     });
   }
 

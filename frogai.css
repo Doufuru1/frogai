@@ -238,9 +238,26 @@ body {
 
 .wallet-box { margin-bottom: 18px; }
 .wallet-info {
-  display: flex; align-items: center; gap: 10px; justify-content: center;
-  color: var(--nvidia-light); font-weight: 600; margin-top: 14px;
+  display: flex; flex-direction: column; gap: 10px;
+  margin-top: 14px; padding: 16px;
+  background: rgba(0,0,0,0.25); border: 1px solid rgba(118,185,0,0.25);
+  border-radius: 14px;
 }
+.wallet-row {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 10px; font-size: 0.92rem;
+}
+.wallet-row:first-child {
+  justify-content: flex-start; gap: 10px; padding-bottom: 10px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  margin-bottom: 4px;
+}
+.wallet-address {
+  font-family: var(--font-display); font-weight: 700; color: var(--nvidia-light);
+  margin-left: auto;
+}
+.wallet-label { color: var(--muted); }
+.wallet-value { font-weight: 600; color: var(--text); }
 .wallet-dot { width: 10px; height: 10px; background: var(--nvidia); border-radius: 50%; animation: pulse 1.6s infinite; }
 .hidden { display: none !important; }
 
