@@ -163,10 +163,12 @@ body {
 }
 @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
 .hero-img {
-  width: 88%; border-radius: 28px;
-  box-shadow: 0 30px 80px rgba(0,0,0,0.6);
+  width: 78%; border-radius: 50%;
+  box-shadow: 0 0 80px rgba(118,185,0,0.35), 0 30px 80px rgba(0,0,0,0.6);
   position: relative; z-index: 2;
   object-fit: cover;
+  background: #000;
+  aspect-ratio: 1 / 1;
 }
 .floating-tag {
   position: absolute; z-index: 3;
