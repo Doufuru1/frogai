@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FROGAI — BNB Chain AI MEME 股票概念代币</title>
+  <meta name="description" content="FROGAI：首个基于 BNB Chain 的 AI MEME 股票概念代币。总量 10 亿，50% 公平铸造，50% 生态激励。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="frogai.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="glow orb-1"></div>
+  <div class="glow orb-2"></div>
+
+  <nav class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">🐸</span>
+        <span>FROG<span class="logo-ai">AI</span></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="菜单">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#presale">预售</a></li>
+        <li><a href="#tokenomics">代币经济</a></li>
+        <li><a href="#dividend">生态激励</a></li>
+        <li><a href="#roadmap">路线图</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="badge">
+          <span class="pulse"></span>
+          BNB Chain Fair Mint
+        </div>
+        <h1 class="hero-title">
+          FROGAI
+          <span class="hero-sub">机械青蛙 · AI MEME 股票概念代币</span>
+        </h1>
+        <p class="hero-desc">
+          首个基于 BNB Chain 的 AI MEME 股票概念代币。以 AI 为核心、社区为驱动、科技资产叙事为引擎，打造全新 MEME 价值生态。
+        </p>
+        <div class="hero-actions">
+          <a href="#presale" class="btn btn-primary">参与铸造</a>
+          <a href="#tokenomics" class="btn btn-ghost">了解代币经济</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="hero-stat-value">1B</div>
+            <div class="hero-stat-label">总供应量</div>
+          </div>
+          <div>
+            <div class="hero-stat-value">50%</div>
+            <div class="hero-stat-label">公平铸造</div>
+          </div>
+          <div>
+            <div class="hero-stat-value">50%</div>
+            <div class="hero-stat-label">生态激励池</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-ring"></div>
+        <img src="assets/mech-frog-hero.jpg" alt="Mech Frog AI Mascot" class="hero-img" />
+        <div class="floating-tag tag-1">AI Powered</div>
+        <div class="floating-tag tag-2">Built for Future</div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section presale" id="presale">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Fair Mint</span>
+        <h2 class="section-title">公平铸造</h2>
+        <p class="section-desc">每份 10 万枚 FROGAI，售价 0.1 BNB，单账户上限 2 BNB。</p>
+      </div>
+
+      <div class="presale-grid">
+        <div class="presale-card glass">
+          <div class="presale-card-head">
+            <h3>参与铸造</h3>
+            <span class="status-open">进行中</span>
+          </div>
+
+          <div class="progress-box">
+            <div class="progress-label">
+              <span>铸造进度</span>
+              <span id="progressText">0%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="progressFill" style="width:0%"></div>
+            </div>
+            <div class="progress-meta">
+              <span id="soldShares">0 / 5,000 份</span>
+              <span id="raisedBNB">0 / 500 BNB</span>
+            </div>
+          </div>
+
+          <div class="price-row">
+            <div class="price-item">
+              <span class="price-label">单价</span>
+              <span class="price-value">0.1 BNB</span>
+            </div>
+            <div class="price-item">
+              <span class="price-label">每份数量</span>
+              <span class="price-value">100,000 FROGAI</span>
+            </div>
+            <div class="price-item">
+              <span class="price-label">单账户上限</span>
+              <span class="price-value">2 BNB</span>
+            </div>
+          </div>
+
+          <div class="wallet-box">
+            <button class="btn btn-connect" id="connectBtn">连接钱包</button>
+            <div class="wallet-info hidden" id="walletInfo">
+              <span class="wallet-dot"></span>
+              <span id="walletAddress">0x...</span>
+            </div>
+          </div>
+
+          <div class="buy-form" id="buyForm">
+            <label class="input-label">
+              购买份数
+              <span class="input-hint">1 份 = 0.1 BNB = 100,000 FROGAI</span>
+            </label>
+            <div class="input-wrap">
+              <button class="qty-btn" id="minusBtn" aria-label="减少">−</button>
+              <input type="number" id="shareInput" value="1" min="1" max="20" step="1" />
+              <button class="qty-btn" id="plusBtn" aria-label="增加">+</button>
+            </div>
+            <div class="buy-meta">
+              <span>支付 <strong id="bnbCost">0.1 BNB</strong></span>
+              <span>获得 <strong id="tokenGet">100,000 FROGAI</strong></span>
+            </div>
+            <button class="btn btn-primary btn-block" id="buyBtn">立即铸造</button>
+            <p class="form-note">请确保钱包在 BNB Chain 网络，并保留少量 BNB 作为 Gas。</p>
+          </div>
+        </div>
+
+        <div class="info-cards">
+          <div class="info-card glass">
+            <div class="info-icon">🛡️</div>
+            <h4>公平启动</h4>
+            <p>无私募、无团队预留，50% 总量进入公平铸造池。</p>
+          </div>
+          <div class="info-card glass">
+            <div class="info-icon">💸</div>
+            <h4>生态激励</h4>
+            <p>50% 代币注入激励池，持有者有机会获得 NVIDIA 主题奖励权益。</p>
+          </div>
+          <div class="info-card glass">
+            <div class="info-icon">🧬</div>
+            <h4>AI + MEME</h4>
+            <p>机械青蛙形象致敬 AI 算力文化，社区驱动，让 AI 与 MEME 碰撞。</p>
+          </div>
+          <div class="info-card glass">
+            <div class="info-icon">🔥</div>
+            <h4>燃烧通缩</h4>
+            <p>未来交易手续费部分回购并销毁，持续减少流通量。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tokenomics" id="tokenomics">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Tokenomics</span>
+        <h2 class="section-title">代币经济</h2>
+        <p class="section-desc">总量 1,000,000,000 FROGAI，分配透明。</p>
+      </div>
+
+      <div class="tokenomics-grid">
+        <div class="donut-wrap glass">
+          <svg viewBox="0 0 200 200" class="donut">
+            <circle cx="100" cy="100" r="80" fill="none" stroke="#1a1a1a" stroke-width="24" />
+            <circle cx="100" cy="100" r="80" fill="none" stroke="#76B900" stroke-width="24" stroke-dasharray="251.2 251.2" stroke-dashoffset="125.6" transform="rotate(-90 100 100)" />
+            <circle cx="100" cy="100" r="80" fill="none" stroke="#4CAF50" stroke-width="24" stroke-dasharray="251.2 251.2" stroke-dashoffset="0" transform="rotate(90 100 100)" />
+          </svg>
+          <div class="donut-center">
+            <div class="donut-value">1B</div>
+            <div class="donut-label">FROGAI</div>
+          </div>
+        </div>
+        <div class="tokenomics-list">
+          <div class="tokenomics-item">
+            <span class="tokenomics-dot" style="background:#76B900"></span>
+            <div>
+              <h4>公平铸造池</h4>
+              <p>500,000,000 FROGAI（50%）用于本次公开铸造。</p>
+            </div>
+            <span class="tokenomics-pct">50%</span>
+          </div>
+          <div class="tokenomics-item">
+            <span class="tokenomics-dot" style="background:#4CAF50"></span>
+            <div>
+              <h4>生态激励池</h4>
+              <p>500,000,000 FROGAI（50%）用于生态激励与 NVIDIA 主题奖励活动。</p>
+            </div>
+            <span class="tokenomics-pct">50%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dividend" id="dividend">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Ecosystem Incentives</span>
+        <h2 class="section-title">生态激励机制</h2>
+        <p class="section-desc">持有 FROGAI，即可参与生态激励计划。</p>
+      </div>
+
+      <div class="dividend-cards">
+        <div class="dividend-card glass">
+          <div class="dividend-num">01</div>
+          <h4>持仓快照</h4>
+          <p>系统定期对链上持仓地址进行快照，按比例计算激励权重。</p>
+        </div>
+        <div class="dividend-card glass">
+          <div class="dividend-num">02</div>
+          <h4>激励来源</h4>
+          <p>50% 生态激励池代币逐步释放；后续交易手续费持续注入活动奖池。</p>
+        </div>
+        <div class="dividend-card glass">
+          <div class="dividend-num">03</div>
+          <h4>权益发放</h4>
+          <p>符合规则的持有者有机会获得与 NVIDIA（英伟达）相关的奖励活动权益。</p>
+        </div>
+      </div>
+
+      <div class="disclaimer-box">
+        <p><strong>声明：</strong>FROGAI 是社区 MEME 代币，与 NVIDIA Corporation 及其关联公司无官方关联。生态激励计划与奖励活动权益由社区运营，不构成任何投资建议或收益承诺。加密货币波动极大，请理性参与。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section roadmap" id="roadmap">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Roadmap</span>
+        <h2 class="section-title">路线图</h2>
+      </div>
+
+      <div class="roadmap-line">
+        <div class="roadmap-item active">
+          <div class="roadmap-dot"></div>
+          <div class="roadmap-card glass">
+            <span class="roadmap-phase">Phase 1</span>
+            <h4>Genesis 铸造</h4>
+            <p>公平铸造启动，建立社区，完成初始流动性布局。</p>
+          </div>
+        </div>
+        <div class="roadmap-item">
+          <div class="roadmap-dot"></div>
+          <div class="roadmap-card glass">
+            <span class="roadmap-phase">Phase 2</span>
+            <h4>上线 DEX</h4>
+            <p>在 PancakeSwap 等 BNB Chain DEX 上线交易，添加流动性。</p>
+          </div>
+        </div>
+        <div class="roadmap-item">
+          <div class="roadmap-dot"></div>
+          <div class="roadmap-card glass">
+            <span class="roadmap-phase">Phase 3</span>
+            <h4>生态激励与燃烧</h4>
+            <p>启动生态激励计划，上线交易手续费回购销毁机制。</p>
+          </div>
+        </div>
+        <div class="roadmap-item">
+          <div class="roadmap-dot"></div>
+          <div class="roadmap-card glass">
+            <span class="roadmap-phase">Phase 4</span>
+            <h4>AI 生态扩展</h4>
+            <p>推出 NFT、AI 算力主题社区活动与合作伙伴计划。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section faq" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">FAQ</span>
+        <h2 class="section-title">常见问题</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item glass">
+          <button class="faq-q">
+            <span>如何参与 FROGAI 铸造？</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            <p>使用支持 BNB Chain 的钱包（如 MetaMask、Trust Wallet），连接本页面，输入购买份数并确认交易即可。每份 0.1 BNB，单账户上限 2 BNB。</p>
+          </div>
+        </div>
+        <div class="faq-item glass">
+          <button class="faq-q">
+            <span>FROGAI 总量是多少？</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            <p>总量固定 1,000,000,000 枚（10 亿），其中 50% 用于公平铸造，50% 用于生态激励池。</p>
+          </div>
+        </div>
+        <div class="faq-item glass">
+          <button class="faq-q">
+            <span>生态激励如何发放？</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            <p>生态激励池代币会按持仓快照比例逐步释放。符合规则的持有者有机会获得与 NVIDIA（英伟达）相关的奖励活动权益。具体规则以社区公告为准。</p>
+          </div>
+        </div>
+        <div class="faq-item glass">
+          <button class="faq-q">
+            <span>FROGAI 与 NVIDIA 有关系吗？</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            <p>没有。FROGAI 是首个基于 BNB Chain 的 AI MEME 股票概念代币，与 NVIDIA Corporation 及其关联公司无任何官方关系。相关奖励活动权益由社区运营，不构成任何证券或股票承诺。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">🐸</span>
+        <span>FROG<span class="logo-ai">AI</span></span>
+      </div>
+      <p class="footer-copy">© 2026 FROGAI Community. 仅供娱乐，不构成投资建议。</p>
+      <div class="footer-links">
+        <a href="#" target="_blank">Twitter / X</a>
+        <a href="#" target="_blank">Telegram</a>
+        <a href="#" target="_blank">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="frogai.js"></script>
+</body>
+</html>
