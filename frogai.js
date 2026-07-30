@@ -166,7 +166,7 @@
     });
   }, { threshold: 0.1 });
 
-  document.querySelectorAll('.info-card, .dividend-card, .roadmap-item, .tokenomics-item, .faq-item').forEach(el => {
+  document.querySelectorAll('.info-card, .liquidity-card, .roadmap-item, .tokenomics-item, .faq-item').forEach(el => {
     el.style.opacity = '0';
     el.style.transform = 'translateY(24px)';
     el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';

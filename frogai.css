@@ -76,6 +76,12 @@ body {
   color: var(--text); text-decoration: none;
   display: flex; align-items: center; gap: 8px;
 }
+.logo-img {
+  width: 40px; height: 40px; border-radius: 50%;
+  object-fit: cover; border: 2px solid var(--nvidia);
+  box-shadow: 0 0 12px rgba(118,185,0,0.4);
+}
+.logo-text { font-size: 1.6rem; font-weight: 800; }
 .logo-icon { font-size: 1.4rem; }
 .logo-ai { color: var(--nvidia); }
 .nav-links {
@@ -266,11 +272,11 @@ body {
 .tokenomics-pct { margin-left: auto; font-family: var(--font-display); font-size: 1.4rem; font-weight: 700; color: var(--nvidia-light); }
 
 /* Dividend */
-.dividend-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-bottom: 42px; }
-.dividend-card { padding: 28px; position: relative; overflow: hidden; }
-.dividend-num { font-family: var(--font-display); font-size: 3rem; font-weight: 900; color: rgba(118,185,0,0.18); position: absolute; top: 12px; right: 18px; }
-.dividend-card h4 { font-size: 1.2rem; margin-bottom: 12px; position: relative; z-index: 1; }
-.dividend-card p { color: var(--muted); font-size: 0.92rem; position: relative; z-index: 1; }
+.liquidity-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-bottom: 42px; }
+.liquidity-card { padding: 28px; position: relative; overflow: hidden; }
+.liquidity-num { font-family: var(--font-display); font-size: 3rem; font-weight: 900; color: rgba(118,185,0,0.18); position: absolute; top: 12px; right: 18px; }
+.liquidity-card h4 { font-size: 1.2rem; margin-bottom: 12px; position: relative; z-index: 1; }
+.liquidity-card p { color: var(--muted); font-size: 0.92rem; position: relative; z-index: 1; }
 
 .disclaimer-box {
   border: 1px solid rgba(255,200,0,0.25); background: rgba(255,200,0,0.06);
@@ -315,6 +321,12 @@ body {
 .footer { border-top: 1px solid rgba(255,255,255,0.06); padding: 40px 0; }
 .footer-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
 .footer-brand { font-family: var(--font-display); font-size: 1.4rem; font-weight: 800; display: flex; align-items: center; gap: 8px; }
+.footer-brand .logo-img {
+  width: 36px; height: 36px; border-radius: 50%;
+  object-fit: cover; border: 2px solid var(--nvidia);
+  box-shadow: 0 0 10px rgba(118,185,0,0.35);
+}
+.footer-brand .logo-text { font-size: 1.4rem; font-weight: 800; }
 .footer-copy { color: var(--muted); font-size: 0.9rem; }
 .footer-links { display: flex; gap: 20px; }
 .footer-links a { color: var(--muted); text-decoration: none; transition: color 0.2s; }
@@ -330,7 +342,7 @@ body {
   .hero-stats { justify-content: center; }
   .presale-grid { grid-template-columns: 1fr; }
   .tokenomics-grid { grid-template-columns: 1fr; }
-  .dividend-cards { grid-template-columns: 1fr; }
+  .liquidity-cards { grid-template-columns: 1fr; }
   .roadmap-line { grid-template-columns: 1fr 1fr; }
 }
 
@@ -346,6 +358,8 @@ body {
   .nav-links a { display: block; padding: 14px 24px; }
   .hero { padding: 120px 0 60px; }
   .hero-img { width: 92%; }
+  .logo-img { width: 34px; height: 34px; }
+  .logo-text { font-size: 1.3rem; }
   .price-row { grid-template-columns: 1fr; }
   .info-cards { grid-template-columns: 1fr; }
   .roadmap-line { grid-template-columns: 1fr; }
