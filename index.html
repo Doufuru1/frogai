@@ -65,12 +65,12 @@
             <div class="hero-stat-label" data-i18n="hero.statTotal">总供应量</div>
           </div>
           <div>
-            <div class="hero-stat-value">50%</div>
-            <div class="hero-stat-label" data-i18n="hero.statMint">公平铸造</div>
+            <div class="hero-stat-value">2%</div>
+            <div class="hero-stat-label" data-i18n="hero.statTax">交易税</div>
           </div>
           <div>
-            <div class="hero-stat-value">50%</div>
-            <div class="hero-stat-label" data-i18n="hero.statLiquidity">流动性池</div>
+            <div class="hero-stat-value">BNB</div>
+            <div class="hero-stat-label" data-i18n="hero.statChain">BNB Chain</div>
           </div>
         </div>
       </div>
@@ -104,21 +104,6 @@
           <p class="launchpad-intro" data-i18n="launchpad.intro">
             FROGAI 已在 Flap 发射平台完成公平启动。点击下方按钮领取分红，或复制合约地址在 BNB Chain 上查看。
           </p>
-
-          <div class="launchpad-meta">
-            <div class="meta-item">
-              <span class="meta-label" data-i18n="launchpad.totalLabel">总供应量</span>
-              <span class="meta-value">1,000,000,000 FROGAI</span>
-            </div>
-            <div class="meta-item">
-              <span class="meta-label" data-i18n="launchpad.fairLabel">公平启动比例</span>
-              <span class="meta-value">50%</span>
-            </div>
-            <div class="meta-item">
-              <span class="meta-label" data-i18n="launchpad.liqLabel">流动性</span>
-              <span class="meta-value">50%</span>
-            </div>
-          </div>
 
           <div class="ca-box">
             <span class="ca-label" data-i18n="launchpad.caLabel">合约地址</span>
@@ -165,72 +150,33 @@
       <div class="section-head">
         <span class="section-tag" data-i18n="tokenomics.tag">Tokenomics</span>
         <h2 class="section-title" data-i18n="tokenomics.title">代币经济</h2>
-        <p class="section-desc" data-i18n="tokenomics.desc">总量 1,000,000,000 FROGAI，分配透明。</p>
+        <p class="section-desc" data-i18n="tokenomics.desc">总量 1,000,000,000 FROGAI，分配公开透明，已通过 Flap 发射平台完成公平启动。</p>
       </div>
 
-      <div class="tokenomics-grid">
-        <div class="donut-wrap glass">
-          <svg viewBox="0 0 200 200" class="donut">
-            <circle cx="100" cy="100" r="80" fill="none" stroke="#1a1a1a" stroke-width="24" />
-            <circle cx="100" cy="100" r="80" fill="none" stroke="#76B900" stroke-width="24" stroke-dasharray="251.2 251.2" stroke-dashoffset="125.6" transform="rotate(-90 100 100)" />
-            <circle cx="100" cy="100" r="80" fill="none" stroke="#4CAF50" stroke-width="24" stroke-dasharray="251.2 251.2" stroke-dashoffset="0" transform="rotate(90 100 100)" />
-          </svg>
-          <div class="donut-center">
-            <div class="donut-value">1B</div>
-            <div class="donut-label" data-i18n="tokenomics.donutLabel">FROGAI</div>
+      <div class="tokenomics-simple">
+        <div class="tokenomics-item glass">
+          <span class="tokenomics-dot" style="background:#76B900"></span>
+          <div>
+            <h4 data-i18n="tokenomics.totalTitle">总供应量</h4>
+            <p data-i18n="tokenomics.totalDesc">1,000,000,000 FROGAI，无增发机制。</p>
           </div>
+          <span class="tokenomics-pct">1B</span>
         </div>
-        <div class="tokenomics-list">
-          <div class="tokenomics-item">
-            <span class="tokenomics-dot" style="background:#76B900"></span>
-            <div>
-              <h4 data-i18n="tokenomics.mintTitle">Flap 公平发射池</h4>
-              <p data-i18n="tokenomics.mintDesc">500,000,000 FROGAI（50%）通过 Flap 发射平台进行公平启动。</p>
-            </div>
-            <span class="tokenomics-pct">50%</span>
+        <div class="tokenomics-item glass">
+          <span class="tokenomics-dot" style="background:#4CAF50"></span>
+          <div>
+            <h4 data-i18n="tokenomics.taxTitle">交易税</h4>
+            <p data-i18n="tokenomics.taxDesc">买入与卖出均收取 2% 交易税，持续奖励持有者并回流流动性。</p>
           </div>
-          <div class="tokenomics-item">
-            <span class="tokenomics-dot" style="background:#4CAF50"></span>
-            <div>
-              <h4 data-i18n="tokenomics.liqTitle">流动性池</h4>
-              <p data-i18n="tokenomics.liqDesc">500,000,000 FROGAI（50%）用于添加流动性。</p>
-            </div>
-            <span class="tokenomics-pct">50%</span>
-          </div>
+          <span class="tokenomics-pct">2%</span>
         </div>
-      </div>
-
-      <div class="tax-section">
-        <div class="section-head" style="margin-top: 60px;">
-          <span class="section-tag" data-i18n="tax.tag">Transaction Tax</span>
-          <h2 class="section-title" data-i18n="tax.title">交易税</h2>
-          <p class="section-desc" data-i18n="tax.desc">买入与卖出均收取 2% 交易税，持续奖励持有者并回流流动性。</p>
-        </div>
-        <div class="tax-grid">
-          <div class="tax-card glass">
-            <div class="tax-icon">🛒</div>
-            <div class="tax-value">2%</div>
-            <h4 data-i18n="tax.buyTitle">Buy Tax</h4>
-            <p data-i18n="tax.buyDesc">买入税费</p>
+        <div class="tokenomics-item glass">
+          <span class="tokenomics-dot" style="background:#9be12e"></span>
+          <div>
+            <h4 data-i18n="tokenomics.rewardTitle">StockFi 奖励</h4>
+            <p data-i18n="tokenomics.rewardDesc">持币即可获得 NVDAB 股票代币分红，将 MEME 与 StockFi 结合。</p>
           </div>
-          <div class="tax-card glass">
-            <div class="tax-icon">💰</div>
-            <div class="tax-value">2%</div>
-            <h4 data-i18n="tax.holderTitle">Holder Rewards</h4>
-            <p data-i18n="tax.holderDesc">持币分红，持续奖励长期持有者</p>
-          </div>
-          <div class="tax-card glass">
-            <div class="tax-icon">📉</div>
-            <div class="tax-value">2%</div>
-            <h4 data-i18n="tax.sellTitle">Sell Tax</h4>
-            <p data-i18n="tax.sellDesc">卖出税费</p>
-          </div>
-          <div class="tax-card glass">
-            <div class="tax-icon">🌊</div>
-            <div class="tax-value">2%</div>
-            <h4 data-i18n="tax.liqTitle">Liquidity Backflow</h4>
-            <p data-i18n="tax.liqDesc">自动回流流动性底池，增强稳定性</p>
-          </div>
+          <span class="tokenomics-pct">NVDAB</span>
         </div>
       </div>
     </div>
@@ -241,14 +187,14 @@
       <div class="section-head">
         <span class="section-tag" data-i18n="liquidity.tag">Liquidity</span>
         <h2 class="section-title" data-i18n="liquidity.title">流动性机制</h2>
-        <p class="section-desc" data-i18n="liquidity.desc">50% 代币用于添加流动性，支撑公平交易与价格发现。</p>
+        <p class="section-desc" data-i18n="liquidity.desc">公平启动募集的资金将用于添加流动性，支撑公平交易与价格发现。</p>
       </div>
 
       <div class="liquidity-cards">
         <div class="liquidity-card glass">
           <div class="liquidity-num">01</div>
-          <h4 data-i18n="liquidity.card1Title">流动性锁定</h4>
-          <p data-i18n="liquidity.card1Desc">铸造结束后，50% 代币按既定计划注入 PancakeSwap 等 DEX 流动性池。</p>
+          <h4 data-i18n="liquidity.card1Title">流动性已燃烧</h4>
+          <p data-i18n="liquidity.card1Desc">LP 100% 黑洞，无法撤回。</p>
         </div>
         <div class="liquidity-card glass">
           <div class="liquidity-num">02</div>
@@ -261,12 +207,6 @@
           <p data-i18n="liquidity.card3Desc">后续交易手续费持续回购并注入流动性，推动长期生态健康发展。</p>
         </div>
       </div>
-
-      <div class="disclaimer-box">
-        <p data-i18n="liquidity.disclaimer" data-i18n-html="liquidity.disclaimer">所有铸造的 BNB 将全部用于添加流动性。铸造结束后剩余的代币将全部销毁。</p>
-      </div>
-    </div>
-  </section>
 
   <section class="section roadmap" id="roadmap">
     <div class="container">
@@ -335,7 +275,7 @@
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-a">
-            <p data-i18n="faq.a2">总量固定 1,000,000,000 枚（10 亿），其中 50% 用于公平铸造，50% 用于添加流动性。</p>
+            <p data-i18n="faq.a2">总量固定 1,000,000,000 枚（10 亿），已通过 Flap 发射平台完成公平启动。</p>
           </div>
         </div>
         <div class="faq-item glass">
@@ -344,7 +284,7 @@
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-a">
-            <p data-i18n="faq.a3">公平铸造结束后，50% 代币将用于在 PancakeSwap 等 DEX 添加流动性，并视情况进行锁定。具体方案以社区公告为准。</p>
+            <p data-i18n="faq.a3">公平启动结束后，代币将用于在 PancakeSwap 等 DEX 添加流动性，并视情况进行锁定。具体方案以社区公告为准。</p>
           </div>
         </div>
         <div class="faq-item glass">

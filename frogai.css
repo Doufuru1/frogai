@@ -240,18 +240,7 @@ body {
   margin-bottom: 26px;
 }
 
-.launchpad-meta {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 12px;
-  margin-bottom: 26px;
-}
-.meta-item {
-  background: rgba(0,0,0,0.25); border: 1px solid rgba(255,255,255,0.08);
-  border-radius: 14px; padding: 16px; text-align: center;
-}
-.meta-label { display: block; color: var(--muted); font-size: 0.8rem; margin-bottom: 6px; }
-.meta-value { display: block; font-family: var(--font-display); font-weight: 700; color: var(--nvidia-light); font-size: 0.95rem; }
+.launchpad-card .btn-block { margin-top: 8px; }
 
 .ca-box {
   display: flex; align-items: center; gap: 10px; flex-wrap: nowrap;
@@ -292,21 +281,17 @@ body {
 .info-card p strong { color: var(--text); }
 
 /* Tokenomics */
-.tokenomics-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
-.donut-wrap { position: relative; width: 300px; height: 300px; margin: 0 auto; padding: 30px; }
-.donut { width: 100%; height: 100%; transform: rotate(-90deg); }
-.donut-center {
-  position: absolute; inset: 0; display: flex; flex-direction: column;
-  align-items: center; justify-content: center; pointer-events: none;
+.tokenomics-simple { display: flex; flex-direction: column; gap: 18px; max-width: 800px; margin: 0 auto; }
+.tokenomics-simple .tokenomics-item {
+  display: flex; align-items: center; gap: 16px;
+  padding: 22px; border-radius: 16px;
+  background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06);
 }
-.donut-value { font-family: var(--font-display); font-size: 2.6rem; font-weight: 800; color: var(--nvidia-light); }
-.donut-label { color: var(--muted); font-size: 0.95rem; }
-.tokenomics-list { display: flex; flex-direction: column; gap: 20px; }
-.tokenomics-item { display: flex; align-items: flex-start; gap: 16px; padding: 22px; border-radius: 16px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); }
-.tokenomics-dot { width: 18px; height: 18px; border-radius: 50%; margin-top: 4px; flex-shrink: 0; }
+.tokenomics-dot { width: 18px; height: 18px; border-radius: 50%; flex-shrink: 0; }
 .tokenomics-item h4 { font-size: 1.1rem; margin-bottom: 4px; }
 .tokenomics-item p { color: var(--muted); font-size: 0.9rem; }
-.tokenomics-pct { margin-left: auto; font-family: var(--font-display); font-size: 1.4rem; font-weight: 700; color: var(--nvidia-light); }
+.tokenomics-pct { margin-left: auto; font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: var(--nvidia-light); }
+.tokenomics-grid, .donut-wrap, .donut, .donut-center, .tokenomics-list, .tax-section, .tax-grid { display: none; }
 
 /* Dividend */
 .liquidity-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-bottom: 42px; }
@@ -315,13 +300,10 @@ body {
 .liquidity-card h4 { font-size: 1.2rem; margin-bottom: 12px; position: relative; z-index: 1; }
 .liquidity-card p { color: var(--muted); font-size: 0.92rem; position: relative; z-index: 1; }
 
-.disclaimer-box {
-  border: 1px solid rgba(255,200,0,0.25); background: rgba(255,200,0,0.06);
-  border-radius: 16px; padding: 20px 24px; color: #e5dca8; font-size: 0.92rem;
-}
+.disclaimer-box { display: none; }
 
 /* Transaction Tax */
-.tax-section { margin-top: 60px; }
+.tax-section { display: none; }
 .tax-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 .tax-card { padding: 28px; text-align: center; transition: transform 0.25s, border-color 0.25s; }
 .tax-card:hover { transform: translateY(-4px); border-color: rgba(118,185,0,0.5); }
@@ -387,10 +369,10 @@ body {
   .hero-desc { margin-left: auto; margin-right: auto; }
   .hero-actions { justify-content: center; }
   .hero-stats { justify-content: center; }
-  .presale-grid { grid-template-columns: 1fr; }
-  .tokenomics-grid { grid-template-columns: 1fr; }
+  .presale-grid { display: none; }
+  .tokenomics-grid { display: none; }
   .liquidity-cards { grid-template-columns: 1fr; }
-  .tax-grid { grid-template-columns: repeat(2, 1fr); }
+  .tax-grid { display: none; }
   .roadmap-line { grid-template-columns: 1fr 1fr; }
 }
 
