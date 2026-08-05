@@ -211,74 +211,55 @@ body {
 .section-title { font-family: var(--font-display); font-size: clamp(2rem, 5vw, 2.8rem); font-weight: 800; }
 .section-desc { color: var(--muted); margin-top: 12px; font-size: 1.05rem; }
 
-/* Presale */
-.presale-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 28px; }
-.presale-card { padding: 32px; }
-.presale-card-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; }
-.presale-card-head h3 { font-family: var(--font-display); font-size: 1.5rem; }
+/* Launchpad */
+.launchpad-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 28px; }
+.launchpad-card { padding: 32px; }
+.launchpad-brand {
+  display: flex; align-items: center; gap: 18px;
+  margin-bottom: 28px;
+}
+.launchpad-brand h3 { font-family: var(--font-display); font-size: 1.5rem; }
+.launchpad-logo {
+  width: 72px; height: 72px; border-radius: 18px;
+  object-fit: cover;
+  box-shadow: 0 0 30px rgba(118,185,0,0.25);
+  background: #c8ff00;
+}
 .status-open {
+  display: inline-block;
   background: rgba(118,185,0,0.14); color: var(--nvidia-light);
   border: 1px solid var(--border); padding: 6px 12px; border-radius: 999px;
   font-size: 0.8rem; font-weight: 700;
+  margin-top: 6px;
 }
 
-.progress-box { margin-bottom: 26px; }
-.progress-label { display: flex; justify-content: space-between; font-weight: 600; margin-bottom: 10px; }
-.progress-track { height: 12px; background: rgba(255,255,255,0.08); border-radius: 999px; overflow: hidden; }
-.progress-fill { height: 100%; background: linear-gradient(90deg, var(--nvidia), var(--nvidia-light)); border-radius: 999px; transition: width 1s ease; }
-.progress-meta { display: flex; justify-content: space-between; color: var(--muted); font-size: 0.85rem; margin-top: 10px; }
+.launchpad-intro {
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 26px;
+}
 
-.price-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 24px; }
-.price-item {
+.launchpad-meta {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 26px;
+}
+.meta-item {
   background: rgba(0,0,0,0.25); border: 1px solid rgba(255,255,255,0.08);
   border-radius: 14px; padding: 16px; text-align: center;
 }
-.price-label { display: block; color: var(--muted); font-size: 0.8rem; margin-bottom: 6px; }
-.price-value { display: block; font-family: var(--font-display); font-weight: 700; color: var(--nvidia-light); font-size: 0.95rem; }
+.meta-label { display: block; color: var(--muted); font-size: 0.8rem; margin-bottom: 6px; }
+.meta-value { display: block; font-family: var(--font-display); font-weight: 700; color: var(--nvidia-light); font-size: 0.95rem; }
 
-.wallet-box { margin-bottom: 18px; }
-.wallet-info {
-  display: flex; flex-direction: column; gap: 10px;
-  margin-top: 14px; padding: 16px;
-  background: rgba(0,0,0,0.25); border: 1px solid rgba(118,185,0,0.25);
-  border-radius: 14px;
-}
-.wallet-row {
-  display: flex; align-items: center; justify-content: space-between;
-  gap: 10px; font-size: 0.92rem;
-}
-.wallet-row:first-child {
-  justify-content: flex-start; gap: 10px; padding-bottom: 10px;
-  border-bottom: 1px solid rgba(255,255,255,0.08);
-  margin-bottom: 4px;
-}
-.wallet-address {
-  font-family: var(--font-display); font-weight: 700; color: var(--nvidia-light);
-  margin-left: auto;
-}
-.wallet-label { color: var(--muted); }
-.wallet-value { font-weight: 600; color: var(--text); }
-.wallet-dot { width: 10px; height: 10px; background: var(--nvidia); border-radius: 50%; animation: pulse 1.6s infinite; }
-.hidden { display: none !important; }
-
-.input-label { display: block; font-weight: 600; margin-bottom: 10px; }
-.input-hint { display: block; color: var(--muted); font-size: 0.8rem; font-weight: 400; margin-top: 2px; }
-.input-wrap { display: flex; align-items: stretch; border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; overflow: hidden; }
-.input-wrap input {
-  flex: 1; background: transparent; border: none; color: var(--text);
-  text-align: center; font-size: 1.4rem; font-weight: 700; padding: 14px;
-  outline: none; font-family: var(--font-display);
-}
-.qty-btn {
-  width: 56px; background: rgba(118,185,0,0.12); border: none;
-  color: var(--nvidia-light); font-size: 1.4rem; cursor: pointer; transition: background 0.2s;
-}
-.qty-btn:hover { background: rgba(118,185,0,0.25); }
-.buy-meta { display: flex; justify-content: space-between; margin-top: 16px; color: var(--muted); font-size: 0.95rem; }
-.buy-meta strong { color: var(--text); }
+.launchpad-btn { width: 100%; }
 .form-note { color: var(--muted); font-size: 0.8rem; margin-top: 12px; text-align: center; }
 
 .info-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+
+/* Deprecated presale helpers (kept for safety) */
+.hidden { display: none !important; }
 .info-card { padding: 24px; transition: transform 0.25s, border-color 0.25s; }
 .info-card:hover { transform: translateY(-4px); border-color: rgba(118,185,0,0.5); }
 .info-icon { font-size: 1.8rem; margin-bottom: 12px; }

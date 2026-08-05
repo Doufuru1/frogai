@@ -32,7 +32,7 @@
         </button>
       </div>
       <ul class="nav-links" id="navLinks">
-        <li><a href="#presale" data-i18n="nav.presale">预售</a></li>
+        <li><a href="#launchpad" data-i18n="nav.launchpad">发射平台</a></li>
         <li><a href="#tokenomics" data-i18n="nav.tokenomics">代币经济</a></li>
         <li><a href="#liquidity" data-i18n="nav.liquidity">流动性</a></li>
         <li><a href="#roadmap" data-i18n="nav.roadmap">路线图</a></li>
@@ -56,7 +56,7 @@
           首个基于 BNB Chain 的 AI MEME 股票概念代币。以 AI 为核心、社区为驱动、科技资产叙事为引擎，打造全新 MEME 价值生态。
         </p>
         <div class="hero-actions">
-          <a href="#presale" class="btn btn-primary" data-i18n="hero.ctaPrimary">参与铸造</a>
+          <a href="#launchpad" class="btn btn-primary" data-i18n="hero.ctaPrimary">前往 Flap 发射平台</a>
           <a href="#tokenomics" class="btn btn-ghost" data-i18n="hero.ctaSecondary">了解代币经济</a>
         </div>
         <div class="hero-stats">
@@ -83,108 +83,67 @@
     </div>
   </header>
 
-  <section class="section presale" id="presale">
+  <section class="section launchpad" id="launchpad">
     <div class="container">
       <div class="section-head">
-        <span class="section-tag" data-i18n="presale.tag">Fair Mint</span>
-        <h2 class="section-title" data-i18n="presale.title">公平铸造</h2>
-        <p class="section-desc" data-i18n="presale.desc">每份 10 万枚 FROGAI，售价 0.1 BNB，单账户上限 2 BNB。</p>
+        <span class="section-tag" data-i18n="launchpad.tag">Fair Launch</span>
+        <h2 class="section-title" data-i18n="launchpad.title">Flap 发射平台 公平启动</h2>
+        <p class="section-desc" data-i18n="launchpad.desc">FROGAI 已迁移至 Flap 发射平台进行公平启动，所有用户可在统一规则下参与，无私募、无团队预留。</p>
       </div>
 
-      <div class="presale-grid">
-        <div class="presale-card glass">
-          <div class="presale-card-head">
-            <h3 data-i18n="presale.cardTitle">参与铸造</h3>
-            <span class="status-open" data-i18n="presale.status">进行中</span>
-          </div>
-
-          <div class="progress-box">
-            <div class="progress-label">
-              <span data-i18n="presale.progress">铸造进度</span>
-              <span id="progressText">0%</span>
-            </div>
-            <div class="progress-track">
-              <div class="progress-fill" id="progressFill" style="width:0%"></div>
-            </div>
-            <div class="progress-meta">
-              <span id="soldShares">0 / 5,000 份</span>
-              <span id="raisedBNB">0 / 500 BNB</span>
+      <div class="launchpad-grid">
+        <div class="launchpad-card glass">
+          <div class="launchpad-brand">
+            <img src="assets/flap-logo.jpg" alt="Flap Launchpad" class="launchpad-logo" />
+            <div>
+              <h3 data-i18n="launchpad.cardTitle">Flap 发射平台</h3>
+              <span class="status-open" data-i18n="launchpad.status">公平启动中</span>
             </div>
           </div>
 
-          <div class="price-row">
-            <div class="price-item">
-              <span class="price-label" data-i18n="presale.priceLabel">单价</span>
-              <span class="price-value">0.1 BNB</span>
+          <p class="launchpad-intro" data-i18n="launchpad.intro">
+            点击下方按钮前往 Flap 发射平台参与 FROGAI 公平启动。平台将自动完成代币分配与流动性添加，确保过程公开透明。
+          </p>
+
+          <div class="launchpad-meta">
+            <div class="meta-item">
+              <span class="meta-label" data-i18n="launchpad.totalLabel">总供应量</span>
+              <span class="meta-value">1,000,000,000 FROGAI</span>
             </div>
-            <div class="price-item">
-              <span class="price-label" data-i18n="presale.amountLabel">每份数量</span>
-              <span class="price-value">100,000 FROGAI</span>
+            <div class="meta-item">
+              <span class="meta-label" data-i18n="launchpad.fairLabel">公平启动比例</span>
+              <span class="meta-value">50%</span>
             </div>
-            <div class="price-item">
-              <span class="price-label" data-i18n="presale.maxLabel">单账户上限</span>
-              <span class="price-value">2 BNB</span>
+            <div class="meta-item">
+              <span class="meta-label" data-i18n="launchpad.liqLabel">流动性</span>
+              <span class="meta-value">50%</span>
             </div>
           </div>
 
-          <div class="wallet-box">
-            <button class="btn btn-connect" id="connectBtn" data-i18n="presale.connect">连接钱包</button>
-            <div class="wallet-info hidden" id="walletInfo">
-              <div class="wallet-row">
-                <span class="wallet-dot"></span>
-                <span data-i18n="wallet.status">已连接</span>
-                <span id="walletAddress" class="wallet-address">0x...</span>
-              </div>
-              <div class="wallet-row">
-                <span class="wallet-label" data-i18n="wallet.network">网络</span>
-                <span class="wallet-value" id="walletNetwork">BNB Chain</span>
-              </div>
-              <div class="wallet-row">
-                <span class="wallet-label" data-i18n="wallet.balance">余额</span>
-                <span class="wallet-value" id="walletBalance">-- BNB</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="buy-form" id="buyForm">
-            <label class="input-label">
-              <span data-i18n="presale.inputLabel">购买份数</span>
-              <span class="input-hint" data-i18n="presale.inputHint">1 份 = 0.1 BNB = 100,000 FROGAI</span>
-            </label>
-            <div class="input-wrap">
-              <button class="qty-btn" id="minusBtn" aria-label="减少">−</button>
-              <input type="number" id="shareInput" value="1" min="1" max="20" step="1" />
-              <button class="qty-btn" id="plusBtn" aria-label="增加">+</button>
-            </div>
-            <div class="buy-meta">
-              <span><span data-i18n="presale.pay">支付</span> <strong id="bnbCost">0.1 BNB</strong></span>
-              <span><span data-i18n="presale.receive">获得</span> <strong id="tokenGet">100,000 FROGAI</strong></span>
-            </div>
-            <button class="btn btn-primary btn-block" id="buyBtn" data-i18n="presale.buyBtn">立即铸造</button>
-            <p class="form-note" data-i18n="presale.gasNote">请确保钱包在 BNB Chain 网络，并保留少量 BNB 作为 Gas。</p>
-          </div>
+          <a href="#" class="btn btn-primary btn-block launchpad-btn" target="_blank" rel="noopener" data-i18n="launchpad.cta">立即前往 Flap 发射平台</a>
+          <p class="form-note" data-i18n="launchpad.note">请使用支持 BNB Chain 的钱包（如 MetaMask、Trust Wallet）访问平台。</p>
         </div>
 
         <div class="info-cards">
           <div class="info-card glass">
             <div class="info-icon">🛡️</div>
-            <h4 data-i18n="presale.info1Title">公平启动</h4>
-            <p data-i18n="presale.info1Desc">无私募、无团队预留，50% 总量进入公平铸造池。</p>
+            <h4 data-i18n="launchpad.info1Title">公平启动</h4>
+            <p data-i18n="launchpad.info1Desc">无私募、无团队预留，50% 总量通过 Flap 发射平台公平分配。</p>
           </div>
           <div class="info-card glass">
             <div class="info-icon">💸</div>
-            <h4 data-i18n="presale.info2Title">添加流动性</h4>
-            <p data-i18n="presale.info2Desc">50% 代币用于添加流动性，支撑 DEX 交易与价格稳定。</p>
+            <h4 data-i18n="launchpad.info2Title">添加流动性</h4>
+            <p data-i18n="launchpad.info2Desc">50% 代币用于添加流动性，支撑 DEX 交易与价格稳定。</p>
           </div>
           <div class="info-card glass">
             <div class="info-icon">🧬</div>
-            <h4 data-i18n="presale.info3Title">AI + MEME</h4>
-            <p data-i18n="presale.info3Desc">AI FROG 形象致敬 AI 算力文化，社区驱动，让 AI 与 MEME 碰撞。</p>
+            <h4 data-i18n="launchpad.info3Title">AI + MEME</h4>
+            <p data-i18n="launchpad.info3Desc">AI FROG 形象致敬 AI 算力文化，社区驱动，让 AI 与 MEME 碰撞。</p>
           </div>
           <div class="info-card glass">
             <div class="info-icon">🔥</div>
-            <h4 data-i18n="presale.info4Title">燃烧通缩</h4>
-            <p data-i18n="presale.info4Desc">未来交易手续费部分回购并销毁，持续减少流通量。</p>
+            <h4 data-i18n="launchpad.info4Title">燃烧通缩</h4>
+            <p data-i18n="launchpad.info4Desc">未来交易手续费部分回购并销毁，持续减少流通量。</p>
           </div>
         </div>
       </div>
@@ -215,8 +174,8 @@
           <div class="tokenomics-item">
             <span class="tokenomics-dot" style="background:#76B900"></span>
             <div>
-              <h4 data-i18n="tokenomics.mintTitle">公平铸造池</h4>
-              <p data-i18n="tokenomics.mintDesc">500,000,000 FROGAI（50%）用于本次公开铸造。</p>
+              <h4 data-i18n="tokenomics.mintTitle">Flap 公平发射池</h4>
+              <p data-i18n="tokenomics.mintDesc">500,000,000 FROGAI（50%）通过 Flap 发射平台进行公平启动。</p>
             </div>
             <span class="tokenomics-pct">50%</span>
           </div>
@@ -311,8 +270,8 @@
           <div class="roadmap-dot"></div>
           <div class="roadmap-card glass">
             <span class="roadmap-phase" data-i18n="roadmap.phase1Tag">Phase 1</span>
-            <h4 data-i18n="roadmap.phase1Title">Genesis 铸造</h4>
-            <p data-i18n="roadmap.phase1Desc">公平铸造启动，建立社区，完成初始流动性布局。</p>
+            <h4 data-i18n="roadmap.phase1Title">Flap 公平发射</h4>
+            <p data-i18n="roadmap.phase1Desc">在 Flap 发射平台启动公平发射，建立社区，完成初始流动性布局。</p>
           </div>
         </div>
         <div class="roadmap-item">
@@ -353,11 +312,11 @@
       <div class="faq-list">
         <div class="faq-item glass">
           <button class="faq-q">
-            <span data-i18n="faq.q1">如何参与 FROGAI 铸造？</span>
+            <span data-i18n="faq.q1">如何参与 FROGAI 公平启动？</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-a">
-            <p data-i18n="faq.a1">使用支持 BNB Chain 的钱包（如 MetaMask、Trust Wallet），连接本页面，输入购买份数并确认交易即可。每份 0.1 BNB，单账户上限 2 BNB。</p>
+            <p data-i18n="faq.a1">使用支持 BNB Chain 的钱包（如 MetaMask、Trust Wallet），点击下方按钮前往 Flap 发射平台，按照平台规则参与公平启动即可。</p>
           </div>
         </div>
         <div class="faq-item glass">
