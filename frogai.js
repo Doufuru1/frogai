@@ -6,7 +6,7 @@
   const TRANSLATIONS = {
     zh: {
       'page.title': 'FROGAI — BNB Chain AI MEME 股票概念代币',
-      'page.metaDesc': 'FROGAI：首个基于 BNB Chain 的 AI MEME 股票概念代币。总量 10 亿，公平启动，已添加流动性。',
+      'page.metaDesc': '🚀 AI × MEME × StockFi 持币即可参与 NVDAB（英伟达股票代币）分红。',
       'nav.launchpad': '发射平台',
       'nav.tokenomics': '代币经济',
       'nav.liquidity': '流动性',
@@ -107,7 +107,7 @@
     },
     en: {
       'page.title': 'FROGAI — BNB Chain AI MEME Stock Concept Token',
-      'page.metaDesc': 'FROGAI: the first AI MEME stock concept token on BNB Chain. Total supply 1 billion, fair launch, liquidity added.',
+      'page.metaDesc': '🚀 AI × MEME × StockFi. Hold tokens to participate in NVDAB (NVIDIA stock token) dividends.',
       'nav.launchpad': 'Launchpad',
       'nav.tokenomics': 'Tokenomics',
       'nav.liquidity': 'Liquidity',
