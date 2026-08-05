@@ -254,19 +254,19 @@ body {
 .meta-value { display: block; font-family: var(--font-display); font-weight: 700; color: var(--nvidia-light); font-size: 0.95rem; }
 
 .ca-box {
-  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  display: flex; align-items: center; gap: 10px; flex-wrap: nowrap;
   background: rgba(0,0,0,0.25); border: 1px solid rgba(118,185,0,0.25);
-  border-radius: 14px; padding: 12px 14px; margin-bottom: 22px;
+  border-radius: 14px; padding: 10px 14px; margin-bottom: 22px;
 }
-.ca-label { color: var(--muted); font-size: 0.8rem; }
+.ca-label { color: var(--muted); font-size: 0.75rem; white-space: nowrap; }
 .ca-value {
   flex: 1; font-family: var(--font-display); font-weight: 700; color: var(--nvidia-light);
-  font-size: 0.85rem; word-break: break-all;
+  font-size: 0.72rem; letter-spacing: 0.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 .ca-copy {
-  padding: 6px 12px; border-radius: 8px; border: 1px solid var(--border);
+  padding: 5px 10px; border-radius: 8px; border: 1px solid var(--border);
   background: rgba(118,185,0,0.12); color: var(--nvidia-light); font-weight: 600;
-  cursor: pointer; transition: all 0.2s; font-size: 0.8rem;
+  cursor: pointer; transition: all 0.2s; font-size: 0.75rem; white-space: nowrap;
 }
 .ca-copy:hover { background: rgba(118,185,0,0.25); }
 .ca-copy.copied { background: rgba(0,230,118,0.2); color: #00ff77; }
@@ -279,9 +279,17 @@ body {
 .hidden { display: none !important; }
 .info-card { padding: 24px; transition: transform 0.25s, border-color 0.25s; }
 .info-card:hover { transform: translateY(-4px); border-color: rgba(118,185,0,0.5); }
-.info-icon { font-size: 1.8rem; margin-bottom: 12px; }
-.info-card h4 { font-size: 1.1rem; margin-bottom: 8px; }
-.info-card p { color: var(--muted); font-size: 0.9rem; }
+.info-num {
+  font-family: var(--font-display); font-size: 0.85rem; font-weight: 700;
+  color: var(--nvidia); margin-bottom: 10px;
+}
+.info-card h4 { font-size: 1.15rem; margin-bottom: 6px; }
+.info-highlight {
+  font-family: var(--font-display); font-weight: 800; color: var(--nvidia-light);
+  font-size: 1.05rem; margin-bottom: 10px;
+}
+.info-card p { color: var(--muted); font-size: 0.88rem; line-height: 1.6; white-space: pre-line; }
+.info-card p strong { color: var(--text); }
 
 /* Tokenomics */
 .tokenomics-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
@@ -402,10 +410,11 @@ body {
   .logo-text { font-size: 1.3rem; }
   .price-row { grid-template-columns: 1fr; }
   .info-cards { grid-template-columns: 1fr; }
-  .tax-grid { grid-template-columns: 1fr; }
   .roadmap-line { grid-template-columns: 1fr; }
   .roadmap-item:not(:last-child)::before { display: none; }
   .footer-inner { flex-direction: column; text-align: center; }
-  .ca-box { flex-direction: column; align-items: flex-start; gap: 8px; }
+  .ca-box { flex-wrap: wrap; gap: 8px; }
+  .ca-label { width: 100%; }
   .ca-copy { width: 100%; }
+  .ca-value { font-size: 0.65rem; }
 }
