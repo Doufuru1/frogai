@@ -15,7 +15,7 @@
       'hero.badge': 'BNB Chain Fair Launch',
       'hero.subtitle': 'AI FROG · AI MEME 股票概念代币',
       'hero.desc': '首个基于 BNB Chain 的 AI MEME 股票概念代币。以 AI 为核心、社区为驱动、科技资产叙事为引擎，打造全新 MEME 价值生态。',
-      'hero.ctaPrimary': '前往 Flap 发射平台',
+      'hero.ctaPrimary': '领取分红',
       'hero.ctaSecondary': '了解代币经济',
       'hero.statTotal': '总供应量',
       'hero.statMint': '公平启动',
@@ -27,12 +27,14 @@
       'launchpad.desc': 'FROGAI 已在 Flap 发射平台进行公平启动，所有用户可在统一规则下参与，无私募、无团队预留。',
       'launchpad.cardTitle': 'Flap 发射平台',
       'launchpad.status': '公平启动中',
-      'launchpad.intro': '点击下方按钮前往 Flap 发射平台参与 FROGAI 公平启动。平台将自动完成代币分配与流动性添加，确保过程公开透明。',
+      'launchpad.intro': 'FROGAI 已在 Flap 发射平台完成公平启动。点击下方按钮领取分红，或复制合约地址在 BNB Chain 上查看。',
       'launchpad.totalLabel': '总供应量',
       'launchpad.fairLabel': '公平启动比例',
       'launchpad.liqLabel': '流动性',
-      'launchpad.cta': '立即前往 Flap 发射平台',
-      'launchpad.note': '请使用支持 BNB Chain 的钱包（如 MetaMask、Trust Wallet）访问平台。',
+      'launchpad.cta': '领取分红',
+      'launchpad.caLabel': '合约地址',
+      'launchpad.copyBtn': '复制',
+      'launchpad.copied': '已复制',
       'launchpad.info1Title': '公平启动',
       'launchpad.info1Desc': '无私募、无团队预留，50% 总量通过 Flap 发射平台公平分配。',
       'launchpad.info2Title': '添加流动性',
@@ -87,7 +89,7 @@
       'faq.tag': 'FAQ',
       'faq.title': '常见问题',
       'faq.q1': '如何参与 FROGAI 公平启动？',
-      'faq.a1': '使用支持 BNB Chain 的钱包（如 MetaMask、Trust Wallet），点击下方按钮前往 Flap 发射平台，按照平台规则参与公平启动即可。',
+      'faq.a1': '使用支持 BNB Chain 的钱包（如 MetaMask、Trust Wallet），点击「领取分红」按钮前往 Flap 页面，或复制合约地址在 DEX 中查看。',
       'faq.q2': 'FROGAI 总量是多少？',
       'faq.a2': '总量固定 1,000,000,000 枚（10 亿），其中 50% 用于公平启动，50% 用于添加流动性。',
       'faq.q3': '流动性如何添加？',
@@ -110,7 +112,7 @@
       'hero.badge': 'BNB Chain Fair Launch',
       'hero.subtitle': 'AI FROG · AI MEME Stock Concept Token',
       'hero.desc': 'The first AI MEME stock concept token on BNB Chain. Powered by AI, driven by the community, and fueled by tech asset narratives to build a new MEME value ecosystem.',
-      'hero.ctaPrimary': 'Go to Flap Launchpad',
+      'hero.ctaPrimary': 'Claim Dividends',
       'hero.ctaSecondary': 'Tokenomics',
       'hero.statTotal': 'Total Supply',
       'hero.statMint': 'Fair Launch',
@@ -122,12 +124,14 @@
       'launchpad.desc': 'FROGAI is now live on the Flap launchpad for a fair launch. All users can participate under unified rules with no private sale and no team allocation.',
       'launchpad.cardTitle': 'Flap Launchpad',
       'launchpad.status': 'Fair Launch Live',
-      'launchpad.intro': 'Click the button below to go to the Flap launchpad and participate in the FROGAI fair launch. The platform will handle token distribution and liquidity automatically.',
+      'launchpad.intro': 'FROGAI has completed its fair launch on the Flap launchpad. Click the button below to claim dividends, or copy the contract address to view on BNB Chain.',
       'launchpad.totalLabel': 'Total Supply',
       'launchpad.fairLabel': 'Fair Launch Allocation',
       'launchpad.liqLabel': 'Liquidity',
-      'launchpad.cta': 'Go to Flap Launchpad',
-      'launchpad.note': 'Please use a BNB Chain wallet such as MetaMask or Trust Wallet to access the platform.',
+      'launchpad.cta': 'Claim Dividends',
+      'launchpad.caLabel': 'Contract Address',
+      'launchpad.copyBtn': 'Copy',
+      'launchpad.copied': 'Copied',
       'launchpad.info1Title': 'Fair Launch',
       'launchpad.info1Desc': 'No private sale, no team allocation. 50% of total supply is distributed fairly via the Flap launchpad.',
       'launchpad.info2Title': 'Add Liquidity',
@@ -182,7 +186,7 @@
       'faq.tag': 'FAQ',
       'faq.title': 'FAQ',
       'faq.q1': 'How to participate in the FROGAI fair launch?',
-      'faq.a1': 'Use a BNB Chain wallet such as MetaMask or Trust Wallet, click the button below to go to the Flap launchpad, and follow the platform rules to participate in the fair launch.',
+      'faq.a1': 'Use a BNB Chain wallet such as MetaMask or Trust Wallet, click the "Claim Dividends" button to go to the Flap page, or copy the contract address to view on a DEX.',
       'faq.q2': 'What is the total supply of FROGAI?',
       'faq.a2': 'Fixed total supply of 1,000,000,000 (1 billion), with 50% for fair launch and 50% for liquidity.',
       'faq.q3': 'How is liquidity added?',
@@ -276,6 +280,25 @@
       if (!isOpen) item.classList.add('open');
     });
   });
+
+  // ===== Copy CA =====
+  const caValue = document.getElementById('caValue');
+  const copyBtn = document.getElementById('copyCA');
+  if (caValue && copyBtn) {
+    copyBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(caValue.textContent.trim());
+        copyBtn.classList.add('copied');
+        copyBtn.textContent = t('launchpad.copied') || '已复制';
+        setTimeout(() => {
+          copyBtn.classList.remove('copied');
+          copyBtn.textContent = t('launchpad.copyBtn') || '复制';
+        }, 2000);
+      } catch (err) {
+        console.error('Copy failed', err);
+      }
+    });
+  }
 
   // ===== Reveal animation =====
   const observer = new IntersectionObserver((entries) => {
